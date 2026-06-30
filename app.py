@@ -505,5 +505,5 @@ if st.button(
  
  
 #         #run the app 
-#         cd "C:\Users\Asus\Downloads\IIT R FINAL PROJECT FOLDER"
+#         cd "C:\Users\Asus\Downloads\IIT R FINAL PROJECT FOLDER
 # streamlit run app.py
